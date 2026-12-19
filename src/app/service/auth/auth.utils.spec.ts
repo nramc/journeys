@@ -1,4 +1,5 @@
 import AuthUtils from "./auth.utils";
+import { describe, expect, it } from "vitest";
 
 describe('AuthUtils tests', () => {
 

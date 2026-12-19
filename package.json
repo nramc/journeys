@@ -10,7 +10,7 @@
     "test": "ng test",
     "ci:build": "ng build",
     "ci:lint": "ng lint",
-    "ci:test1": "ng test --no-watch --no-progress --browsers=ChromeHeadless",
+    "ci:test1": "ng test --no-watch --no-progress",
     "ci:deploy": "ng deploy --base-href=/ --cname=journey.codewithram.dev --dir=dist/journey/browser --build-target=journey:build:production --repo=https://github.com/nramc/journeys.git --name=nramc --email=ramachandrannellai@gmail.com",
     "lint": "ng lint"
   },
@@ -47,7 +47,7 @@
     "howler": "2.2.4",
     "html-to-image": "1.11.13",
     "jszip": "3.10.2",
-    "katex": "^0.19.1",
+    "katex": "0.18.2",
     "leaflet": "1.9.4",
     "leaflet.fullscreen": "5.3.3",
     "marked": "18.4.2",
@@ -69,7 +69,6 @@
     "@eslint/js": "10.0.1",
     "@types/file-saver": "2.0.7",
     "@types/howler": "2.2.13",
-    "@types/jasmine": "7.0.0",
     "@types/leaflet": "1.9.23",
     "@types/node": "26.6.12",
     "angular-cli-ghpages": "3.1.2",
@@ -77,15 +76,16 @@
     "autoprefixer": "10.7.1",
     "eslint": "10.17.0",
     "istanbul-lib-instrument": "6.0.3",
-    "jasmine-core": "7.1.0",
-    "karma": "6.4.4",
-    "karma-chrome-launcher": "3.2.0",
-    "karma-coverage": "2.2.1",
-    "karma-jasmine": "5.1.0",
-    "karma-jasmine-html-reporter": "2.3.0",
+    "jsdom": "31.3.0",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "@maptiler/sdk": {
+      "maplibre-gl": "5.24.1"
+    }
   }
 }
