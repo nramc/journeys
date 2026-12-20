@@ -1,6 +1,6 @@
 {
   "name": "journey",
-  "version": "0.80.10",
+  "version": "0.80.11",
   "license": "MIT",
   "scripts": {
     "ng": "ng",
