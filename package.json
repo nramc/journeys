@@ -72,7 +72,7 @@
     "@types/leaflet": "1.9.23",
     "@types/node": "26.6.12",
     "angular-cli-ghpages": "3.1.2",
-    "angular-eslint": "22.8.0",
+    "angular-eslint": "22.9.0",
     "autoprefixer": "10.7.1",
     "eslint": "10.17.0",
     "istanbul-lib-instrument": "6.0.3",
